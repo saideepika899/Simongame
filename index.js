@@ -52,12 +52,15 @@ function checkSequence(currentIndex) {
     } else {
         console.log("Wrong sequence! Game over.");
           p.textContent = `Wrong! Game Over. You reached Level ${level}. Press any key to restart.`;
-          p.style.color = 'red';
+          let bdy = document.querySelector('body');
+          bdy.style.backgroundColor = 'red';
+          setTimeout(() => {
+            bdy.style.backgroundColor = 'white';    }, 200);
         // Reset game
        // alert(`Wrong! Game Over. You reached Level ${level}. Press any key to restart.`);
         setTimeout(() => {
   resetGame();
-}, 1000);
+}, 1200);
     }
 }   
 function btnpress() {
